@@ -1,0 +1,6 @@
+{
+  "name": "Humpty Dumpty's Grocery Adventure",
+  "description": "An interactive, colorful animated nursery rhyme adventure teaching preschool children safety, teamwork, and kindness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
